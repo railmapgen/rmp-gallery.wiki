@@ -1,21 +1,27 @@
-This checklist helps ensure all community-submitted gallery works meet our standards for quality and accuracy.
+繁體中文版在後。
 
-## Before you start
+The English version follows.
 
-[Earn Subscriptions Through Community Reviews](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+---
 
-## Criteria
+此清单有助于确保所有社区提交的画廊作品符合我们的质量和准确性标准。
 
-We understand that reviewing gallery submissions is a huge undertaking, so the following requirements are kept as simple as possible.
+## 开始之前
 
-1.  Please ensure the **number of station names** matches the official map.
-2.  Please ensure the **number and names of lines** match the official map. The colors and general direction can be approximate.
-3.  For **lines that are not yet open or have ceased operations**, if they are marked on the official map, you may submit them according to the official colors, text, and styles. Otherwise, they will be rejected.
-4.  Unless there are special circumstances, the **reference link** should be the official website. In a few cases, it can be Wikipedia or an official social media post (e.g., WeChat official account).
+[社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
 
-## Review Template
+## 标准
 
-If it's correct, simply approve it. If there's an error, point out one specific mistake, such as a station name misspelling or a missing station.
+我们深知审核画廊作品的工作量极大，所以以下要求尽可能简单。
+
+1.  请确保**车站名称数量**与官网图一致。
+2.  请确保**线路数量名称**与官网图一致，颜色与走向大致符合即可。
+3.  **未开通和停运等线路**，只要官网图有标识，那就可以按照官网颜色文字等样式提交，否则拒绝。
+4.  参考链接无特殊情况为官网，少部分情况可以是维基百科或官方社交媒体博文如公众号。
+
+## 审核模板
+
+正确无误的回复通过即可，有错误的指出一处错误如站名拼写错误，漏站等。
 
 ---
 
@@ -40,21 +46,21 @@ If it's correct, simply approve it. If there's an error, point out one specific 
 
 ---
 
-此清单有助于确保所有社区提交的画廊作品符合我们的质量和准确性标准。
+This checklist helps ensure all community-submitted gallery works meet our standards for quality and accuracy.
 
-## 开始之前
+## Before you start
 
-[社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+[Earn Subscriptions Through Community Reviews](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
 
-## 标准
+## Criteria
 
-我们深知审核画廊作品的工作量极大，所以以下要求尽可能简单。
+We understand that reviewing gallery submissions is a huge undertaking, so the following requirements are kept as simple as possible.
 
-1.  请确保**车站名称数量**与官网图一致。
-2.  请确保**线路数量名称**与官网图一致，颜色与走向大致符合即可。
-3.  **未开通和停运等线路**，只要官网图有标识，那就可以按照官网颜色文字等样式提交，否则拒绝。
-4.  参考链接无特殊情况为官网，少部分情况可以是维基百科或官方社交媒体博文如公众号。
+1.  Please ensure the **number of station names** matches the official map.
+2.  Please ensure the **number and names of lines** match the official map. The colors and general direction can be approximate.
+3.  For **lines that are not yet open or have ceased operations**, if they are marked on the official map, you may submit them according to the official colors, text, and styles. Otherwise, they will be rejected.
+4.  Unless there are special circumstances, the **reference link** should be the official website. In a few cases, it can be Wikipedia or an official social media post (e.g., WeChat official account).
 
-## 审核模板
+## Review Template
 
-正确无误的回复通过即可，有错误的指出一处错误如站名拼写错误，漏站等。
+If it's correct, simply approve it. If there's an error, point out one specific mistake, such as a station name misspelling or a missing station.
