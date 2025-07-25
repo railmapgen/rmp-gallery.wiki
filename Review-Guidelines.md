@@ -2,7 +2,7 @@ This checklist helps ensure all community-submitted gallery works meet our stand
 
 ## Before you start
 
-[[Earn Subscriptions Through Community Reviews](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+[Earn Subscriptions Through Community Reviews](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
 
 ## Criteria
 
@@ -23,7 +23,7 @@ If it's correct, simply approve it. If there's an error, point out one specific 
 
 ## 開始之前
 
-[[社群審核賺取訂閱](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+[社群審核賺取訂閱](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
 
 ## 準則
 
@@ -44,7 +44,7 @@ If it's correct, simply approve it. If there's an error, point out one specific 
 
 ## 开始之前
 
-[[社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+[社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
 
 ## 标准
 
