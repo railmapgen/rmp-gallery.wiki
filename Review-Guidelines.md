@@ -8,7 +8,9 @@ The English version follows.
 
 ## 开始之前
 
-[社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+请确保您已阅读并理解[社区审核赢取订阅](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)总则。
+
+另外，所有捐赠（标题中包含donation）的议题无需审核。
 
 ## 标准
 
@@ -17,7 +19,7 @@ The English version follows.
 1.  请确保**车站的名称和数量**与官网图一致。
 2.  请确保**线路的数量和名称**与官网图一致，颜色与走向大致符合即可。
 3.  **未开通和停运等线路**，只要官网图有标识，那就可以按照官网颜色文字等样式提交，否则拒绝。
-4.  参考链接无特殊情况为官网，少部分情况可以是维基百科或官方社交媒体博文如公众号。
+4.  参考链接无特殊情况为官网，少部分情况如官网无线路图或过时时可以是维基百科或官方社交媒体博文如公众号。
 
 ## 审核模板
 
@@ -29,7 +31,9 @@ The English version follows.
 
 ## 開始之前
 
-[社群審核賺取訂閱](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+請確保您已閱讀並理解[社群審核賺取訂閱](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)總則。
+
+另外，所有捐贈（標題中包含 donation）的議題無需審核。
 
 ## 準則
 
@@ -50,7 +54,9 @@ This checklist helps ensure all community-submitted gallery works meet our stand
 
 ## Before you start
 
-[Earn Subscriptions Through Community Reviews](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews)
+Please make sure you have read and understood [Earn Subscriptions Through Community Reviews](https://github.com/railmapgen/railmapgen.github.io/wiki/Earn-Subscriptions-Through-Community-Reviews).
+
+Additionally, all donation-related issues (those with "donation" in the title) do not require review.
 
 ## Criteria
 
